@@ -70,14 +70,14 @@ html[lang="fr"] [data-l="en"], html[lang="en"] [data-l="fr"]{display:none !impor
 .pagetitle h1,.pagetitle h2{margin:0;font-size:24px;font-weight:600;color:var(--navy)}
 .pagetitle p{margin:0;color:var(--muted);font-size:14px}
 
-.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
 .visual{background:var(--visual);padding:14px 16px;border:1px solid #DCE3EC;position:relative;min-width:0}
 .visual h3{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--ink)}
 .visual .sub{color:var(--muted);font-size:13px;margin:-6px 0 10px}
 
 /* Cartes KPI */
 .kpi{display:flex;flex-direction:column;justify-content:center;min-height:118px}
-.kpi .v{font-size:40px;font-weight:300;color:var(--navy);line-height:1.1}
+.kpi .v{white-space:nowrap;font-size:40px;font-weight:300;color:var(--navy);line-height:1.1}
 .kpi .l{font-size:13px;color:var(--muted);margin-top:4px;max-width:28ch}
 
 .intro p{margin:0 0 10px;max-width:62ch}
@@ -150,7 +150,7 @@ table.matrix{width:100%;border-collapse:collapse;font-size:13px}
 .mission dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;margin:0;font-size:14px}
 .mission dt{color:var(--muted)}
 .mission dd{margin:0}
-.scrollx{overflow-x:auto}
+.scrollx{overflow-x:auto;position:relative}
 .matrix thead th.c{text-align:center;font-size:12px;min-width:84px}
 .matrix tbody th{font-weight:600;white-space:nowrap;text-align:left;padding-right:16px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -181,7 +181,7 @@ table.matrix{width:100%;border-collapse:collapse;font-size:13px}
   .page{padding:14px 16px}
   .appbar{padding:10px 16px;flex-wrap:wrap}
   .appbar .btn.ghost{display:none}
-  .kpi .v{font-size:32px}
+  .kpi .v{font-size:28px;white-space:normal}
   .gantt .lab{width:96px;font-size:12px}
   .gantt .axis{margin-left:96px}
   .gantt .bar{font-size:11px;padding:3px 5px}
@@ -254,19 +254,19 @@ table.matrix{width:100%;border-collapse:collapse;font-size:13px}
       <div class="l" data-l="en">of reporting and BI in finance and banking</div>
     </div>
     <div class="visual kpi s3">
-      <div class="v">2</div>
-      <div class="l" data-l="fr">migrations vers Power BI, depuis Tableau puis SAP BusinessObjects</div>
-      <div class="l" data-l="en">migrations to Power BI, from Tableau and from SAP BusinessObjects</div>
+      <div class="v">7</div>
+      <div class="l" data-l="fr">rapports migrés vers Power BI, depuis Tableau, SAP BusinessObjects et Excel</div>
+      <div class="l" data-l="en">reports migrated to Power BI, from Tableau, SAP BusinessObjects and Excel</div>
     </div>
     <div class="visual kpi s3">
-      <div class="v">6 – 7</div>
-      <div class="l" data-l="fr">équipes Sales et Finance formées, dans plusieurs pays</div>
-      <div class="l" data-l="en">Sales and Finance teams trained, across several countries</div>
+      <div class="v">~10</div>
+      <div class="l" data-l="fr">équipes métier formées à Power BI, sur mes deux expériences</div>
+      <div class="l" data-l="en">business teams trained in Power BI, across both roles</div>
     </div>
     <div class="visual kpi s3">
-      <div class="v">20 min</div>
-      <div class="l" data-l="fr">pour une collecte de données auparavant irréalisable à la main</div>
-      <div class="l" data-l="en">for a data collection that was impossible to do by hand</div>
+      <div class="v"><span data-l="fr">Jours</span><span data-l="en">Days</span> → min</div>
+      <div class="l" data-l="fr">collectes et rapprochements manuels ramenés à quelques minutes, voire un clic</div>
+      <div class="l" data-l="en">manual data collection and reconciliation cut to minutes, sometimes one click</div>
     </div>
 
     <div class="visual s12">
